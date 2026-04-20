@@ -8,9 +8,9 @@ app for emplyee perfromance. two parts: client, backend.
 - admin assgin review
 - admin edit review
 - admin read feedback
-- emplyee log in
+- employee log in
 - emplyee write feedback
-- emplyee no double submit
+- emlpoyee no double submit
 
 ### tech
 - node, express (backend)
@@ -19,14 +19,14 @@ app for emplyee perfromance. two parts: client, backend.
 
 ### run backend
 - open terminal
-- go `backend` folder
+-  `cd backend`
 - `npm install`
 - `node server.js`
 - run on 5000
 
 ### run client
 - open new terminal
-- go `client` folder
+- `cd client`
 - `npm install`
 - `npm run dev`
 - run on 5173
