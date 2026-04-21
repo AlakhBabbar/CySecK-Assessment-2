@@ -13,6 +13,7 @@ app for emplyee perfromance. two parts: client, backend.
 - emlpoyee no double submit
 - Use username `admin` and pin `111111` for admin login
 - Use username `employee 1` and pin `222222` for employee login
+- Find other employee pins in admin view
 
 ### tech
 - node, express (backend)
